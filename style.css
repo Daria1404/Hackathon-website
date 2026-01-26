@@ -2,22 +2,69 @@
     font-family: Inter;
     src: url("./fonts/Inter-VariableFont_opsz\,wght.ttf");
 }
+.nav-btn{
+    border: none !important;
+    outline: none !important;
+    background-color: #7C4EE4 !important;
+     border-radius: 8px !important;
+     padding: 10px 25px !important;
+     color: white !important;
+}
+.li-active{
+color: #7C4EE4 !important;
 
+}
+.hero-sec{
+    background-color: #7C4EE4 !important;
+
+}
+.hero-btn{
+  background-color: white !important;
+  color: #373737 !important;
+     border-radius: 8px !important;
+  
+}
+.hero-h1{
+    color: white !important;
+}
+.recent-btn{
+  border: none !important;
+  outline: none !important;
+  border: 1px solid #7C4EE4 !important;
+  color: #7C4EE4 !important;
+}
+.recent-span{
+    color: #999999 !important;
+
+}
+.icon{
+    font-size: 25px !important;
+}
+.card{
+    outline: none !important;
+    border: none !important;
+}
+.card h5{
+    font-size: 30px !important;
+}
+.popular-link{
+  color: #7C4EE4 !important;
+
+}
+.border-custom{
+    border-bottom: 2px solid #7C4EE4 !important;
+
+}
 @media screen and (max-width:566px) {
-    
-}
-@media screen and (min-width:567px) and (max-width:766px) {
-    
-}
-@media screen and (min-width:767px) and (max-width:990px) {
-    
+    .hero-para{
+        font-size: 17px !important;
+    }
 }
 @media screen and (min-width:991px) and (max-width:1199px) {
-    
-}
-@media screen and (min-width:1200px) and (max-width:1300px) {
-    
-}
-@media screen and (min-width:1400px){
-    
+    .recent-para{
+        font-size: 15px !important;
+    }
+    .recent-h2{
+        font-size: 35px !important;
+    }
 }
